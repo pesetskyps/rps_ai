@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="2e8f6a6c47c53210cc59b4b4116d43fa" label="x_psep_rps_station" max_length="40" name="x_1853061_rps_is_0_x_psep_rps_station" type="collection">
+        <element attributes="encode_utf8=false" label="Line code" max_length="32" name="line_code" reference="x_1853061_rps_is_0_x_psep_rps_line" reference_qual="javascript:'line_code=' + current.u_line" type="reference" use_reference_qualifier="advanced"/>
+        <element label="Active" max_length="40" name="active" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" label="Code" max_length="40" name="code" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Name" max_length="40" name="name" type="string"/>
+        <index name="index">
+            <element name="line_code"/>
+        </index>
+    </element>
+</database>

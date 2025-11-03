@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="ac425b4947347210cc59b4b4116d43b2" extends="task" label="RPS Issue" max_length="40" name="x_1853061_rps_is_0_rps_issue" type="collection">
+        <element label="Batch/Lot Number" max_length="50" name="u_batch_lot" type="string"/>
+        <element attributes="encode_utf8=false,ref_qual_elements=u_issue_type" label="Failure Mode" max_length="32" name="u_failure_mode" reference="x_1853061_rps_is_0_x_psep_rps_failure_mode" reference_qual="javascript:'issue_type_code=' + current.u_issue_type" type="reference" use_reference_qualifier="advanced"/>
+        <element attributes="encode_utf8=false,ref_qual_elements=u_line" label="Station" max_length="32" name="u_station" reference="x_1853061_rps_is_0_x_psep_rps_station" reference_qual="javascript:'line_code=' + current.u_line" type="reference" use_reference_qualifier="advanced"/>
+        <element label="Issue Type" max_length="32" name="u_issue_type" reference="x_1853061_rps_is_0_issue_type" type="reference"/>
+        <element attributes="encode_utf8=false,ref_qual_elements=u_plant" label="Line" max_length="32" name="u_line" reference="x_1853061_rps_is_0_x_psep_rps_line" reference_qual="javascript:'u_plant=' + current.u_plant" type="reference" use_reference_qualifier="advanced"/>
+        <element label="Suspected Root Cause" max_length="200" name="u_suspected_root_cause" type="string"/>
+        <element label="Defect Code" max_length="32" name="u_defect_code" reference="x_1853061_rps_is_0_x_psep_rps_defect_code" type="reference"/>
+        <element label="Plant" max_length="32" name="u_plant" reference="x_1853061_rps_is_0_x_psep_rps_plant" type="reference"/>
+        <element label="Asset" max_length="32" name="u_asset" reference="cmdb" type="reference"/>
+    </element>
+</database>

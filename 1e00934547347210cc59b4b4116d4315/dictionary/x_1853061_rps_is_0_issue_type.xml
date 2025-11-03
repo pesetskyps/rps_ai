@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="71ace6e447c53210cc59b4b4116d4321" label="x_psep_rps_issue_type" max_length="40" name="x_1853061_rps_is_0_issue_type" type="collection">
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <element label="Active" max_length="40" name="active" type="boolean"/>
+        <element label="Code" max_length="40" name="code" type="string"/>
+    </element>
+</database>

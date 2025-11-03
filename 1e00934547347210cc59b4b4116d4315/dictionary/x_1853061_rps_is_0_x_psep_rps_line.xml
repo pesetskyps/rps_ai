@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="cc6fa26c47c53210cc59b4b4116d43b4" label="x_psep_rps_line" max_length="40" name="x_1853061_rps_is_0_x_psep_rps_line" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Name" max_length="40" name="name" type="string"/>
+        <element label="Plant" max_length="32" name="u_plant" reference="x_1853061_rps_is_0_x_psep_rps_plant" type="reference"/>
+        <element label="Active" max_length="40" name="active" type="boolean"/>
+        <element attributes="encode_utf8=false" label="Plant code" max_length="32" name="plant_code" reference="x_1853061_rps_is_0_x_psep_rps_plant" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Code" max_length="40" name="code" type="string"/>
+        <index name="index">
+            <element name="plant_code"/>
+        </index>
+        <index name="index2">
+            <element name="u_plant"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="99ee222c47c53210cc59b4b4116d436a" extends="sys_import_set_row" label="x_1853061_rps_is_0_issue_type Data Mappi" max_length="40" name="x_1853061_rps_is_0_ihub_import_70ceea6847c53210cc59b4b4116d439d" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=name" label="name" max_length="40" name="u_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=code" label="code" max_length="40" name="u_code" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=active" label="active" max_length="40" name="u_active" type="string"/>
+    </element>
+</database>

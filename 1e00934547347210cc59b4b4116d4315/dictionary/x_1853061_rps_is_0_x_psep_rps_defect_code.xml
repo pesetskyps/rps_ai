@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="23cfe6ac47c53210cc59b4b4116d43f9" label="x_psep_rps_defect_code" max_length="40" name="x_1853061_rps_is_0_x_psep_rps_defect_code" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Code" max_length="40" name="code" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Label" max_length="40" name="label" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Issue type code" max_length="32" name="issue_type_code" reference="x_1853061_rps_is_0_issue_type" type="reference"/>
+        <element label="Active" max_length="40" name="active" type="boolean"/>
+    </element>
+</database>

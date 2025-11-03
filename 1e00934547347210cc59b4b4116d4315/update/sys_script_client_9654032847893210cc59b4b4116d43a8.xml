@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>u_plant</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>RPS - Plant update reset fields</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+  if (isLoading) return;
+  g_form.clearValue('u_line');
+  g_form.clearValue('u_station');
+}
+]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-03 13:39:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9654032847893210cc59b4b4116d43a8</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>RPS - Plant update reset fields</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="RPS Issue" source="x_1853061_rps_is_0">1e00934547347210cc59b4b4116d4315</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="RPS Issue">1e00934547347210cc59b4b4116d4315</sys_scope>
+        <sys_update_name>sys_script_client_9654032847893210cc59b4b4116d43a8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-03 13:46:20</sys_updated_on>
+        <table>x_1853061_rps_is_0_rps_issue</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>
